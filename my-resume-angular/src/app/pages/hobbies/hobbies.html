@@ -1,0 +1,290 @@
+<header class="topnav">
+  <div class="wrap">
+    <a routerLink="/" class="brand">
+      <span class="brand-mark" aria-hidden="true">NF</span>
+      <span class="brand-name">
+        Nadia Farhana
+        <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+          <path d="M32 32C22 20 22 8 32 4c10 4 10 16 0 28z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+          <path d="M32 32C44 22 56 22 60 32c-4 10-16 10-28 0z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+          <path d="M32 32C22 44 22 56 32 60c10-4 10-16 0-28z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+          <path d="M32 32C20 22 8 22 4 32c4 10 16 10 28 0z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+          <circle cx="32" cy="32" r="5" fill="#d8b4fe"/>
+        </svg>
+      </span>
+    </a>
+
+    <nav class="navlinks" aria-label="Primary">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+        Home
+      </a>
+
+      <a routerLink="/hobbies" routerLinkActive="active">
+        Hobbies
+      </a>
+
+      <a routerLink="/contact" routerLinkActive="active">
+        Contact
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:52px;padding-bottom:36px;">
+
+  <div class="page-head">
+    <p class="eyebrow">BEYOND THE CLASSROOM</p>
+
+    <h1>Hobbies &amp; Personal Interests</h1>
+
+    <p>
+      From karaoke nights and campus sports to volunteering, cultural dance,
+      and weekend coding, these are the things that keep me curious and inspired.
+    </p>
+
+    <div class="filter-bar" style="justify-content:center;margin-top:20px;">
+      <button type="button" class="filter-btn active" data-hfilter="all">
+        All Interests
+      </button>
+
+      <button type="button" class="filter-btn" data-hfilter="creative">
+        Music, Dance &amp; Design
+      </button>
+
+      <button type="button" class="filter-btn" data-hfilter="active">
+        Active &amp; Community
+      </button>
+
+      <button type="button" class="filter-btn" data-hfilter="tech">
+        Tech &amp; Language
+      </button>
+    </div>
+  </div>
+
+  <div class="hobby-grid">
+
+    <article
+      class="hobby-card"
+      data-hcat="creative"
+      data-htitle="Karaoke &amp; Live Concerts"
+      data-hstory="Music is my favourite way to reset after a busy week of lectures and coding. Whether singing my heart out at karaoke sessions with friends or soaking in the energy of a live concert, music always lifts my mood."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-concert.jpeg"
+          alt="A smiling woman in a dusty-pink hijab and matching jacket poses in tiered concert seating, holding a white microphone and covering much of her face with a pink sign."
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 15a3 3 0 003-3V6a3 3 0 00-6 0v6a3 3 0 003 3z"/>
+            <path d="M19 11v1a7 7 0 01-14 0v-1M12 19v3M9 22h6"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>Karaoke &amp; Concerts</h3>
+        <p>
+          A music lover at heart, singing favourites at karaoke nights and
+          chasing the energy of live concerts.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+
+    <article
+      class="hobby-card"
+      data-hcat="active"
+      data-htitle="Badminton, Cycling &amp; Heritage Hikes"
+      data-hstory="Staying active outdoors helps me recharge. Alongside casual badminton matches and campus cycling, I also served as Treasurer for the Kayang Heritage Hike in June 2026."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-sports.jpg"
+          alt="Badminton racket, shuttlecock, and bicycle on a sunny campus path"
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="17" r="3"/>
+            <path d="M4 4l9 9M9 4l-5 5 2 2M15.5 9.5L19 6l-2-2-3.5 3.5"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>Badminton &amp; Cycling</h3>
+        <p>
+          Staying active outside the classroom through badminton games,
+          evening cycling, and heritage hikes.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+
+    <article
+      class="hobby-card"
+      data-hcat="active"
+      data-htitle="Community Volunteering"
+      data-hstory="Giving back through campus and sports events has taught me teamwork and organisation. I volunteered with SUKMA Selangor 2026 and community programmes such as Secebis Kenangan."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-volunteer.jpeg"
+          alt="Six smiling female university volunteers in red shirts and hijabs pose together at a community sports event"
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21s-7-4.6-9.3-9.1C1.3 8.6 3 5.5 6.2 5c2-.3 3.6.8 4.8 2.4C12.2 5.8 13.8 4.7 15.8 5c3.2.5 4.9 3.6 3.5 6.9C17 16.4 12 21 12 21z"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>Volunteering</h3>
+        <p>
+          Volunteer Secretariat for SUKMA Selangor 2026 and community
+          programmes such as Secebis Kenangan.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+
+    <article
+      class="hobby-card"
+      data-hcat="creative"
+      data-htitle="Cultural Dance Performance"
+      data-hstory="Performing on stage with MISC at the University Cultural Festival (UCF) 2024 and winning Third Place at Persembahan Madani GIG at TM CLAWÉ 2.0 remain some of my proudest campus memories."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-dance.jpeg"
+          alt="Members of a cultural dance group pose proudly on an indoor stage"
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>Cultural Dance</h3>
+        <p>
+          Represented MISC in cultural dance performances at UUM and won
+          Third Place at TM CLAWÉ 2.0.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+
+    <article
+      class="hobby-card"
+      data-hcat="tech"
+      data-htitle="Creative Coding &amp; Malay Linguistics"
+      data-hstory="Beyond assignments, I love experimenting with HTML, CSS, JavaScript, and Python to build useful web and NLP tools like my Final Year Project, Simpul Makna, and exploring Malay corpora in AntConc."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-coding.jpg"
+          alt="Laptop with code, Malay idiom notebook, iced latte, and purple lilies"
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="12" rx="1"/>
+            <path d="M8 20h8M12 16v4"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>Coding &amp; Linguistics</h3>
+        <p>
+          Building small web and NLP projects for fun, from Simpul Makna
+          to corpus explorations in AntConc.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+
+    <article
+      class="hobby-card"
+      data-hcat="creative"
+      data-htitle="UI/UX &amp; Aesthetic Design"
+      data-hstory="I love choosing soft purple palettes, floral lily details, and clean layouts in Figma to make digital products feel calm and welcoming."
+    >
+      <div class="hobby-photo-wrap">
+        <img
+          src="images/hobby-design.jpg"
+          alt="UI wireframes, tablet stylus, and purple color swatches on a wooden desk"
+        >
+
+        <span class="icon-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M4 17l4-4 3 3 5-6 4 5"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="hobby-body">
+        <h3>UI/UX &amp; Creative Design</h3>
+        <p>
+          Designing friendly interfaces and prototypes in Figma,
+          including the EcoBalance project.
+        </p>
+        <span class="project-more">Read note &rarr;</span>
+      </div>
+    </article>
+
+  </div>
+
+</main>
+
+<div
+  class="modal-backdrop"
+  id="hobbyModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="hModalTitle"
+>
+  <div class="modal-box">
+    <button
+      type="button"
+      class="modal-close"
+      id="closeHobbyModal"
+      aria-label="Close modal"
+    >
+      &times;
+    </button>
+
+    <p class="eyebrow" style="margin-bottom:8px;">PERSONAL STORY</p>
+
+    <h3 id="hModalTitle" style="font-size:1.25rem;margin-bottom:10px;"></h3>
+
+    <p id="hModalStory" style="color:var(--ink-soft);margin:0;"></p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>
+    Nadia Farhana Binti Mohd Fazley |
+    Matric No. 300160 |
+    <a
+      href="https://github.com/Nadiafazley"
+      target="_blank"
+      rel="noopener"
+    >
+      github.com/Nadiafazley
+    </a>
+  </p>
+</footer>

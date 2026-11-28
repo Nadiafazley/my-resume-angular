@@ -1,0 +1,433 @@
+<header class="topnav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">NF</span>
+      <span class="brand-name">Nadia Farhana <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true" style="display:inline-block;vertical-align:middle;">
+  <path d="M32 32C22 20 22 8 32 4c10 4 10 16 0 28z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+  <path d="M32 32C44 22 56 22 60 32c-4 10-16 10-28 0z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+  <path d="M32 32C22 44 22 56 32 60c10-4 10-16 0-28z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+  <path d="M32 32C20 22 8 22 4 32c4 10 16 10 28 0z" fill="#f3ecfb" stroke="#c4a7e7" stroke-width="2"/>
+  <circle cx="32" cy="32" r="5" fill="#d8b4fe"/>
+</svg></span>
+    </a>
+    <nav class="navlinks" aria-label="Primary">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+      <a routerLink="/hobbies" routerLinkActive="active">Hobbies</a>
+      <a routerLink="/contact" routerLinkActive="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">HELLO, I'M</p>
+      <h1>Nadia Farhana<br>Binti Mohd Fazley</h1>
+      <div class="pill-row">
+        <span class="pill-tag">Linguistics &times; Technology &times; Creativity</span>
+        <button type="button" class="status-pill" id="statusCycle" title="Click to switch status">
+          <span class="status-dot"></span>
+          <span id="statusText">Building Simpul Makna FYP</span>
+        </button>
+      </div>
+      <p class="intro">A final-year Linguistics and Information Technology student at Universiti Utara Malaysia who loves turning human language, data, and thoughtful design into meaningful digital experiences.</p>
+      <div class="btn-row">
+        <a class="btn btn-fill" href="#projects">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v14m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+          Explore Projects
+        </a>
+        <a class="btn btn-outline" routerLink="/hobbies">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.6-9.3-9.1C1.3 8.6 3 5.5 6.2 5c2-.3 3.6.8 4.8 2.4C12.2 5.8 13.8 4.7 15.8 5c3.2.5 4.9 3.6 3.5 6.9C17 16.4 12 21 12 21z"/></svg>
+          My Hobbies
+        </a>
+        <a class="btn btn-outline" routerLink="/contact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9 6 9-6M3 7v10h18V7M3 7l9-4 9 4"/></svg>
+          Contact Me
+        </a>
+      </div>
+    </div>
+
+    <div class="portrait-col">
+      <div class="portrait-frame">
+        <svg class="flower lily-deco" style="width:66px;left:-20px;top:16px;animation-delay:1.5s;" viewBox="0 0 96 96" aria-hidden="true">
+          <g stroke="#8b5fbf" stroke-width="1.5">
+            <path d="M48 48C34 30 34 12 48 6c14 6 14 24 0 42z" fill="#f7f2fc"/>
+            <path d="M48 48C66 34 84 34 90 48c-6 14-24 14-42 0z" fill="#efe4fb"/>
+            <path d="M48 48C34 66 34 84 48 90c14-6 14-24 0-42z" fill="#f7f2fc"/>
+            <path d="M48 48C30 34 12 34 6 48c6 14 24 14 42 0z" fill="#efe4fb"/>
+          </g>
+          <circle cx="48" cy="48" r="5" fill="#c084fc"/>
+        </svg>
+        <div class="portrait-arch">
+          <img id="heroPortrait" src="images/profile.png" alt="Portrait of Nadia Farhana Binti Mohd Fazley">
+        </div>
+        <svg class="flower lily-deco" style="width:82px;right:-24px;bottom:-8px;" viewBox="0 0 96 96" aria-hidden="true">
+          <g stroke="#8b5fbf" stroke-width="1.5">
+            <path d="M48 48C34 30 34 12 48 6c14 6 14 24 0 42z" fill="#f7f2fc"/>
+            <path d="M48 48C66 34 84 34 90 48c-6 14-24 14-42 0z" fill="#efe4fb"/>
+            <path d="M48 48C34 66 34 84 48 90c14-6 14-24 0-42z" fill="#f7f2fc"/>
+            <path d="M48 48C30 34 12 34 6 48c6 14 24 14 42 0z" fill="#efe4fb"/>
+            <path d="M48 48C28 24 16 18 12 12c6 4 12 16 36 36z" fill="#e3d4f7"/>
+            <path d="M48 48C68 24 80 18 84 12c-6 4-12 16-36 36z" fill="#e3d4f7"/>
+          </g>
+          <circle cx="48" cy="48" r="6" fill="#c084fc"/>
+          <circle cx="44" cy="44" r="1.8" fill="#5b3a8e"/>
+          <circle cx="52" cy="45" r="1.8" fill="#5b3a8e"/>
+          <circle cx="48" cy="53" r="1.8" fill="#5b3a8e"/>
+        </svg>
+      </div>
+
+      <div class="hero-note-card">
+        <div class="hero-note-top">
+          <strong>Quick Note</strong>
+          <button type="button" class="mini-btn" id="nextFactBtn">Next Fact</button>
+        </div>
+        <p id="funFactText">My Final Year Project, Simpul Makna, teaches Malay idioms in context using tokenisation and stemming.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="stat-bar">
+    <div class="stat">
+      <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span>
+      <span><strong>Linguistics &amp; IT</strong><span>Final-Year Honours</span></span>
+    </div>
+    <div class="stat">
+      <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span>
+      <span><strong>UUM</strong><span>Universiti Utara Malaysia</span></span>
+    </div>
+    <div class="stat">
+      <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+      <span><strong>NLP &amp; Data</strong><span>Web, SQL &amp; Analytics</span></span>
+    </div>
+    <div class="stat">
+      <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+      <span><strong>Internship</strong><span>8 Mar to 8 Jul 2027</span></span>
+    </div>
+  </div>
+
+  <div class="section two-col" id="about">
+    <div>
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
+          <h2>About Me</h2>
+        </div>
+      </div>
+      <div class="card">
+        <div class="persona-tabs" role="tablist">
+          <button type="button" class="persona-tab active" data-persona="story">My Story</button>
+          <button type="button" class="persona-tab" data-persona="linguist">The Linguist</button>
+          <button type="button" class="persona-tab" data-persona="builder">The Builder</button>
+        </div>
+        <p id="personaText">I study how people communicate and how software understands us. As a final-year Linguistics and Information Technology student at Universiti Utara Malaysia, I enjoy blending language analysis, data analytics, and clean UI/UX design into helpful tools. I am currently looking for an internship placement from 8 March to 8 July 2027 where I can contribute both technical curiosity and strong communication.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></span>
+          <h2>Education</h2>
+        </div>
+      </div>
+      <div class="card">
+        <ul class="timeline">
+          <li>
+            <h3>Bachelor of Arts (Hons.) in Linguistics and Information Technology</h3>
+            <p class="meta">Universiti Utara Malaysia (UUM) | 2023 to Present</p>
+          </li>
+          <li>
+            <h3>Malaysian Higher School Certificate (STPM)</h3>
+            <p class="meta">Sekolah Menengah Kebangsaan (L) Methodist | 2021 to 2022 | MUET Band 3.5</p>
+          </li>
+          <li>
+            <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+            <p class="meta">Sekolah Menengah Kebangsaan Cheras | 2016 to 2020</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="projects">
+    <div class="section-head">
+      <div class="section-title-group">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>
+        <h2>All Projects &amp; Technical Works</h2>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all">All (12)</button>
+        <button type="button" class="filter-btn" data-filter="nlp">NLP &amp; Linguistics</button>
+        <button type="button" class="filter-btn" data-filter="data">Data &amp; ML</button>
+        <button type="button" class="filter-btn" data-filter="dev">Apps, QA &amp; Design</button>
+      </div>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+      <article class="project-card" data-category="nlp" data-title="Simpul Makna (Final Year Project)" data-stack="HTML, CSS, JavaScript, Firebase, Malay NLP" data-detail="My Final Year Project is a context-based Malay idiom learning website. It integrates NLP features including tokenisation, affix stemming, phrase matching, and negation detection so learners can explore how idioms behave inside real sentences.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18v12H3z"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <span class="project-badge">Final Year Project</span>
+          </div>
+          <h3>Simpul Makna</h3>
+          <p>Context-based Malay idiom learning website built with HTML, CSS, JavaScript, and Firebase using tokenisation, affix stemming, phrase matching, and negation detection.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="nlp" data-title="Malaysian Parliamentary Hansard NLP Pipeline" data-stack="Python, Streamlit, NLP Preprocessing, Terminology Extraction" data-detail="Built a Python and Streamlit text preprocessing pipeline and public policy terminology extraction prototype using Malaysian Parliamentary Hansard corpus data.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5a2 2 0 012-2h9l5 5v11a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M14 3v5h5"/></svg></span>
+            <span class="project-badge">NLP Pipeline</span>
+          </div>
+          <h3>Parliamentary Hansard NLP Pipeline</h3>
+          <p>Python and Streamlit text preprocessing pipeline and public policy terminology extraction system built on Malaysian Parliamentary Hansard text.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="data" data-title="Manglish Emotion Classification" data-stack="Python, TF-IDF, Naive Bayes, Logistic Regression, Linear SVM" data-detail="Developed a supervised machine learning text classification workflow for detecting emotions in code-mixed Manglish text using TF-IDF vectorization and multiple classifiers.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span>
+            <span class="project-badge">Machine Learning</span>
+          </div>
+          <h3>Manglish Emotion Classifier</h3>
+          <p>Supervised machine learning project classifying emotions in code-mixed Manglish text with TF-IDF, Naive Bayes, Logistic Regression, and Linear SVM.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="data" data-title="Smartphone Price and 5G Predictive Analytics" data-stack="Python, Pandas, EDA, Regression, Random Forest" data-detail="Applied data preprocessing, exploratory data analysis, feature engineering, and predictive modelling techniques to examine smartphone pricing trends and 5G hardware features.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span>
+            <span class="project-badge">Predictive Analytics</span>
+          </div>
+          <h3>Smartphone Price &amp; 5G Predictive Analytics</h3>
+          <p>Applied data preprocessing, exploratory data analysis, and predictive modelling techniques to analyse smartphone pricing and 5G features.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="data" data-title="Southeast Asian Cinema 200-Film IMDb Analysis" data-stack="Instant Data Scraper, Microsoft Excel, Corpus Analysis" data-detail="Collected, cleaned, and analysed a 200-film IMDb dataset spanning Malaysia, Indonesia, Thailand, and Singapore to compare audience trends and regional cinema patterns.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 12h20"/></svg></span>
+            <span class="project-badge">Data Scraping</span>
+          </div>
+          <h3>SEA Cinema 200-Film IMDb Analysis</h3>
+          <p>Scraped, cleaned, and analysed a 200-film IMDb dataset across Malaysia, Indonesia, Thailand, and Singapore using Excel and corpus methods.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="nlp" data-title="Malay Official Letter Corpus Analysis" data-stack="AntConc, Corpus Linguistics, Collocations, N-grams" data-detail="Conducted a structured corpus analysis of formal Malay official letters using AntConc to investigate word frequency patterns, collocations, clusters, and n-grams in administrative writing.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V4H6.5A2.5 2.5 0 004 6.5v13z"/></svg></span>
+            <span class="project-badge">Corpus Linguistics</span>
+          </div>
+          <h3>Malay Official Letter Corpus Analysis</h3>
+          <p>Conducted corpus analysis of Malay official letters using AntConc to examine word frequency, collocations, clusters, and n-grams.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="nlp" data-title="NLP Emotion Dataset Collection &amp; Bernama POS Corpus" data-stack="Dataset Curation, AntConc, Subtitle Edit, POS Tagging" data-detail="Curated structured emotion classification text datasets, annotated Malay parts of speech on Bernama news articles in AntConc, and created timed Malay SRT subtitles.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+            <span class="project-badge">Linguistic Data</span>
+          </div>
+          <h3>Emotion Dataset &amp; Malay Corpus Tagging</h3>
+          <p>Collected emotion NLP datasets, conducted Bernama news parts-of-speech analysis in AntConc, and produced Malay audiovisual SRT subtitles.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="dev" data-title="Falcolee E-Commerce Dashboard Software Testing" data-stack="Selenium WebDriver, IEEE Std 829-2008, Black-Box Testing" data-detail="Designed and executed a comprehensive software test plan combining manual testing, Selenium WebDriver automation, Equivalence Partitioning, Boundary Value Analysis, and Decision Tables.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></span>
+            <span class="project-badge">Software QA</span>
+          </div>
+          <h3>Falcolee E-Commerce Dashboard QA</h3>
+          <p>Created an IEEE Std 829 software test plan with manual test cases and Selenium WebDriver automation for an e-commerce dashboard.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="dev" data-title="EcoBalance UI/UX Design Project" data-stack="Figma, Wireframing, Interactive Prototyping, Usability" data-detail="Designed an interactive user interface prototype in Figma focused on clear navigation, accessible visual hierarchy, and an intuitive user journey.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+            <span class="project-badge">UI/UX Design</span>
+          </div>
+          <h3>EcoBalance</h3>
+          <p>Designed a user interface prototype focused on usability, clear navigation, and smooth user experience using Figma.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="dev" data-title="Bookmate Java Book Recommendation App" data-stack="Java, Java Swing GUI, Object-Oriented Programming" data-detail="Developed Bookmate, a Java book recommendation application featuring both a console interface and an interactive Java Swing desktop GUI.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V4H6.5A2.5 2.5 0 004 6.5v13z"/><path d="M8 7h8"/></svg></span>
+            <span class="project-badge">Java GUI</span>
+          </div>
+          <h3>Bookmate Book Recommendation App</h3>
+          <p>Built a Java book recommendation application complete with both console and Java Swing graphical user interfaces.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="dev" data-title="Sunway Lagoon Ticketing System" data-stack="Java, Object-Oriented Programming, Search &amp; Pricing Logic" data-detail="Developed a Java-based ticketing management application supporting ticket purchasing, dynamic pricing, record search, updates, deletion, and promotional code validation.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16v4a4 4 0 100 6v4H4v-4a4 4 0 100-6z"/></svg></span>
+            <span class="project-badge">Java System</span>
+          </div>
+          <h3>Sunway Lagoon Ticketing System</h3>
+          <p>Developed a Java-based ticketing system with ticket purchasing, pricing, search, update, deletion, and promotional code functions.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+
+      <article class="project-card" data-category="dev" data-title="Student Database System &amp; WordWiser Brand" data-stack="SQL, MySQL, JDBC, Canva, Visual Grammar" data-detail="Built a relational SQL database application for managing student records alongside creative brand identity work for WordWiser and multimodal discourse analysis on public health infographics.">
+        <div>
+          <div class="project-top">
+            <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+            <span class="project-badge">Database &amp; Brand</span>
+          </div>
+          <h3>Student Database &amp; WordWiser</h3>
+          <p>Built a relational SQL student record system and designed the WordWiser translation service brand identity and client feedback workflow.</p>
+        </div>
+        <span class="project-more">View project details &rarr;</span>
+      </article>
+    </div>
+  </div>
+
+  <div class="section" id="skills">
+    <div class="section-head">
+      <div class="section-title-group">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+        <h2>Technical Skills &amp; Tools</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="skill-group">
+        <h3>Programming Languages</h3>
+        <ul class="chip-list"><li class="chip">Java</li><li class="chip">JavaScript</li><li class="chip">Python</li><li class="chip">SQL</li><li class="chip">HTML</li><li class="chip">CSS</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Database Management</h3>
+        <ul class="chip-list"><li class="chip">PostgreSQL</li><li class="chip">MySQL</li><li class="chip">Firebase (Cloud Firestore)</li><li class="chip">Supabase</li><li class="chip">JDBC</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Data Analytics &amp; Machine Learning</h3>
+        <ul class="chip-list"><li class="chip">Pandas</li><li class="chip">Data Preprocessing</li><li class="chip">Exploratory Data Analysis</li><li class="chip">Feature Engineering</li><li class="chip">Regression</li><li class="chip">Classification</li><li class="chip">Random Forest</li><li class="chip">Predictive Analytics</li><li class="chip">Data Visualisation</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>NLP, Linguistics &amp; Media</h3>
+        <ul class="chip-list"><li class="chip">Tokenisation</li><li class="chip">Stemming</li><li class="chip">Corpus Analysis</li><li class="chip">Linguistic Data Analysis</li><li class="chip">Translation &amp; Localisation</li><li class="chip">Subtitling &amp; Dubbing</li></ul>
+      </div>
+      <div class="skill-group">
+        <h3>Software &amp; Technical Tools</h3>
+        <ul class="chip-list"><li class="chip">Figma</li><li class="chip">AntConc</li><li class="chip">Trados</li><li class="chip">VS Code</li><li class="chip">IntelliJ IDEA</li><li class="chip">MySQL Workbench</li><li class="chip">Subtitle Edit</li><li class="chip">Microsoft Excel &amp; Word</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="experience">
+    <div class="section-head">
+      <div class="section-title-group">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg></span>
+        <h2>Work Experience</h2>
+      </div>
+    </div>
+    <div class="card">
+      <article class="entry">
+        <div class="entry-head"><h3>LC Waikiki, Berjaya Times Square</h3><span class="entry-date">2023</span></div>
+        <p class="entry-role">Part-Time Retail Assistant</p>
+        <ul>
+          <li>Assisted customers with product enquiries, recommendations, and general purchasing needs to deliver a positive shopping experience.</li>
+          <li>Provided attentive customer-focused service across busy retail floor hours.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Berjaya Times Square Hotel</h3><span class="entry-date">Hospitality</span></div>
+        <p class="entry-role">Part-Time Kitchen Crew</p>
+        <ul>
+          <li>Assisted with food preparation and daily kitchen operations in accordance with established procedures.</li>
+          <li>Maintained kitchen cleanliness, food hygiene, and sanitation standards throughout service operations.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head"><h3>Shellah, MyTOWN</h3><span class="entry-date">2021</span></div>
+        <p class="entry-role">Part-Time Retail Assistant</p>
+        <ul>
+          <li>Assisted customers with product enquiries and provided courteous, customer-focused service.</li>
+          <li>Supported daily retail operations, including merchandise arrangement and stock management.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+
+  <div class="section" id="leadership">
+    <div class="section-head">
+      <div class="section-title-group">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z"/></svg></span>
+        <h2>Leadership, Events &amp; Languages</h2>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3 style="font-size:1.02rem;margin-bottom:10px;">Leadership &amp; Campus Events</h3>
+        <ul>
+          <li>EXCO, Kelab Linguistik dan Teknologi Maklumat (LinguistScape, 2026)</li>
+          <li>Volunteer Secretariat, SUKMA Selangor 2026: Men's Futsal (August 2026)</li>
+          <li>Treasurer, Kayang Heritage Hike (June 2026)</li>
+          <li>Committee Member, Program Cakna Industri BLIT &times; BCLCIM (May 2025)</li>
+          <li>Committee Member, UUM &times; UNPAD Outbound Mobility Programme, Indonesia (April 2025)</li>
+          <li>Committee Member, Secebis Kenangan, Selamanya Terasa (July 2024)</li>
+          <li>Dance Performance Representative, MISC at University Cultural Festival (UCF) 2024 &amp; Persembahan Madani GIG at TM CLAW&Eacute; 2.0 (May 2024)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1.02rem;margin-bottom:10px;">Achievements &amp; Languages</h3>
+        <ul>
+          <li><strong>Third Place, Group Dance Performance:</strong> Persembahan Madani GIG at TM CLAW&Eacute; 2.0 (May 2024)</li>
+          <li><strong>Malay:</strong> Fluent</li>
+          <li><strong>English:</strong> Intermediate</li>
+        </ul>
+        <p style="margin-top:16px;font-size:0.9rem;color:var(--ink-soft);">Want to see what keeps me energized outside class? Visit my <a routerLink="/hobbies">Hobbies page</a> or say hello on my <a routerLink="/contact">Contact page</a>.</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+    <p class="eyebrow" style="margin-bottom:8px;">PROJECT SPOTLIGHT</p>
+    <h3 id="modalTitle" style="font-size:1.25rem;margin-bottom:10px;"></h3>
+    <p id="modalDetail" style="color:var(--ink-soft);margin-bottom:14px;"></p>
+    <p style="font-size:0.86rem;font-weight:600;color:var(--purple-700);margin:0;" id="modalStack"></p>
+  </div>
+</div>
+
+<footer class="quote-footer">
+  <svg class="quote-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 30 C 200 60 400 0 600 20 C 800 40 1000 0 1200 25 L1200 0 L0 0 Z" fill="#f7f2fc"/>
+  </svg>
+  <blockquote>&ldquo;Bridging language and technology to create meaningful and inclusive digital solutions.&rdquo;</blockquote>
+  <p class="credit">Nadia Farhana Binti Mohd Fazley | Matric No. 300160 | <a href="https://github.com/Nadiafazley" target="_blank" rel="noopener" style="color:#e3d4f7">github.com/Nadiafazley</a></p>
+</footer>
